@@ -1,33 +1,94 @@
-chatgpt.com
-grok.com
-chess.com
-ws.chatgpt.com
-www.chatgpt.com
-chat.openai.com
-android.chat.openai.com
-tcr9i.chat.openai.com
-github.com
-speedtest.net
-npmjs.com
-researchgate.net
-hcaptcha.com
-cloudflareinsights.com
-elsevier.com
-sciencedirect.com
-qaraati.ir
-iranva.ir
-app.hubspot.com
-masterwow.ir
-ilovepdf.com
-tgju.org
-hyundai.com
-verizon.com
-scopus.com
-tandfonline.com
-sourceforge.net
-speedtest.org
-yahoo.com
-samsung.com
-speed.cloudflare.com
-www.speedtest.net
-consumer-masque.cloudflareclient.com
+{
+  "version": 1,
+  "protocol": "masque2",
+  "operators": {
+    "irancell": {
+      "ips": [
+        "162.159.198.19:443",
+        "162.159.199.2:443",
+        "162.159.199.1:443",
+        "162.159.198.2:443",
+        "162.159.198.1:443"
+      ],
+      "sni": [
+        "chatgpt.com",
+        "grok.com",
+        "chess.com",
+        "ws.chatgpt.com",
+        "www.chatgpt.com",
+        "chat.openai.com",
+        "android.chat.openai.com",
+        "tcr9i.chat.openai.com",
+        "github.com",
+        "speedtest.net",
+        "npmjs.com",
+        "researchgate.net",
+        "hcaptcha.com",
+        "cloudflareinsights.com",
+        "elsevier.com",
+        "sciencedirect.com",
+        "qaraati.ir",
+        "iranva.ir",
+        "app.hubspot.com",
+        "masterwow.ir",
+        "ilovepdf.com",
+        "tgju.org",
+        "hyundai.com",
+        "verizon.com",
+        "scopus.com",
+        "tandfonline.com",
+        "sourceforge.net",
+        "speedtest.org",
+        "yahoo.com",
+        "samsung.com",
+        "speed.cloudflare.com",
+        "www.speedtest.net",
+        "consumer-masque.cloudflareclient.com"
+      ]
+    },
+    "mci": {
+      "ips": [
+        "162.159.198.19:443",
+        "162.159.199.2:443",
+        "162.159.199.1:443",
+        "162.159.198.2:443",
+        "162.159.198.1:443"
+      ],
+      "sni": [
+        "chatgpt.com",
+        "grok.com",
+        "chess.com",
+        "ws.chatgpt.com",
+        "www.chatgpt.com",
+        "chat.openai.com",
+        "android.chat.openai.com",
+        "tcr9i.chat.openai.com",
+        "github.com",
+        "speedtest.net",
+        "npmjs.com",
+        "researchgate.net",
+        "hcaptcha.com",
+        "cloudflareinsights.com",
+        "elsevier.com",
+        "sciencedirect.com",
+        "qaraati.ir",
+        "iranva.ir",
+        "app.hubspot.com",
+        "masterwow.ir",
+        "ilovepdf.com",
+        "tgju.org",
+        "hyundai.com",
+        "verizon.com",
+        "scopus.com",
+        "tandfonline.com",
+        "sourceforge.net",
+        "speedtest.org",
+        "yahoo.com",
+        "samsung.com",
+        "speed.cloudflare.com",
+        "www.speedtest.net",
+        "consumer-masque.cloudflareclient.com"
+      ]
+    }
+  }
+}
