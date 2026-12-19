@@ -23,12 +23,12 @@
         "162.159.199.1:443",
         "162.159.198.2:443",
         "162.159.198.1:443"
-      ],
+      ], 
       "sni": [
-        "ws.chatgpt.com",
         "chatgpt.com",
         "grok.com",
         "chess.com",
+        "ws.chatgpt.com",
         "www.chatgpt.com",
         "chat.openai.com",
         "android.chat.openai.com",
@@ -69,10 +69,10 @@
         "162.159.198.1:443"
       ],
       "sni": [
-        "ws.chatgpt.com",
         "chatgpt.com",
         "grok.com",
         "chess.com",
+        "ws.chatgpt.com",
         "www.chatgpt.com",
         "chat.openai.com",
         "android.chat.openai.com",
